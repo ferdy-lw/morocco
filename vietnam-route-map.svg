@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1040" width="1480" height="1040" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Vietnam Route Map — Stops, Accommodation &amp; Transport (42 Nights)</title>
+<desc id="desc">Detailed Vietnam route map from Saigon to Hanoi (1 Mar – 12 Apr 2027, 42 nights) showing all 10 unique bases, Northern Vietnam inset zoom, accommodation strategy, and color-coded transport legs.</desc>
+<defs>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fb"/><stop offset="1" stop-color="#d7eaf4"/></linearGradient>
+<clipPath id="mainClip"><rect x="30" y="82" width="540" height="800" rx="12"/></clipPath>
+<clipPath id="insetClip"><rect x="592" y="108" width="398" height="318" rx="8"/></clipPath>
+<filter id="panelShadow" x="-5%" y="-5%" width="110%" height="112%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/></filter>
+</defs>
+<rect width="1480" height="1040" fill="#f5f6f8"/>
+<text x="32" y="38" font-size="24" font-weight="700" fill="#0f172a">Vietnam Drill-Down Route · 1 Mar – 12 Apr 2027 (42 Nights)</text>
+<text x="32" y="62" font-size="13" fill="#475569">10 unique bases · 12 sequential blocks · Inbound: ✈ Phuket → Saigon (1 Mar) · Outbound: ✈ Hanoi → Taipei (Mon 12 Apr) · 90d single-entry e-Visa</text>
+<rect x="30" y="82" width="540" height="800" rx="12" fill="url(#sea)" stroke="#cbd5e1" stroke-width="1.2" filter="url(#panelShadow)"/>
+<g clip-path="url(#mainClip)">
+<line x1="113.6" y1="82" x2="113.6" y2="882" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="116.6" y="874" font-size="9" fill="#94a3b8">102°E</text>
+<line x1="209.2" y1="82" x2="209.2" y2="882" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="212.2" y="874" font-size="9" fill="#94a3b8">104°E</text>
+<line x1="304.8" y1="82" x2="304.8" y2="882" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="307.8" y="874" font-size="9" fill="#94a3b8">106°E</text>
+<line x1="400.4" y1="82" x2="400.4" y2="882" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="403.4" y="874" font-size="9" fill="#94a3b8">108°E</text>
+<line x1="495.9" y1="82" x2="495.9" y2="882" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="498.9" y="874" font-size="9" fill="#94a3b8">110°E</text>
+<line x1="30" y1="772.6" x2="570" y2="772.6" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="37" y="768.6" font-size="9" fill="#94a3b8">10°N</text>
+<line x1="30" y1="673.3" x2="570" y2="673.3" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="37" y="669.3" font-size="9" fill="#94a3b8">12°N</text>
+<line x1="30" y1="573.9" x2="570" y2="573.9" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="37" y="569.9" font-size="9" fill="#94a3b8">14°N</text>
+<line x1="30" y1="474.5" x2="570" y2="474.5" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="37" y="470.5" font-size="9" fill="#94a3b8">16°N</text>
+<line x1="30" y1="375.2" x2="570" y2="375.2" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="37" y="371.2" font-size="9" fill="#94a3b8">18°N</text>
+<line x1="30" y1="275.8" x2="570" y2="275.8" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="37" y="271.8" font-size="9" fill="#94a3b8">20°N</text>
+<line x1="30" y1="176.5" x2="570" y2="176.5" stroke="#cbd5e1" stroke-width="0.65" stroke-opacity="0.5"/>
+<text x="37" y="172.5" font-size="9" fill="#94a3b8">22°N</text>
+<path d="M 56.3,52.3 L 567.6,52.3 L 567.6,203.8 L 484.0,203.8 L 452.9,193.8 L 426.7,198.8 L 402.8,198.8 L 389.9,195.3 L 370.7,190.4 L 350.2,178.9 L 344.0,160.6 L 337.3,140.7 L 318.2,132.7 L 296.2,125.8 L 272.3,107.9 L 251.3,117.8 L 229.3,135.7 L 206.8,145.7 L 181.5,135.7 L 159.0,140.7 L 136.5,145.7 L 122.2,157.6 L 89.7,171.5 L 56.3,216.2 Z" fill="#f5f2ea" stroke="#d9d1c2" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 56.3,300.7 L 75.4,300.7 L 106.4,362.8 L 144.7,377.7 L 197.2,372.7 L 235.5,407.5 L 245.0,457.2 L 264.2,501.9 L 278.5,546.6 L 288.1,576.4 L 247.4,561.5 L 192.5,556.5 L 154.2,581.4 L 139.9,631.0 L 155.7,690.7 L 56.3,690.7 Z" fill="#f5f2ea" stroke="#d9d1c2" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 122.2,157.6 L 135.1,195.3 L 157.6,212.2 L 171.9,230.1 L 202.0,242.0 L 224.5,259.9 L 235.5,274.8 L 224.5,291.7 L 208.2,301.7 L 219.7,319.5 L 243.6,336.4 L 262.7,356.3 L 275.1,374.2 L 286.6,392.6 L 303.8,409.0 L 322.9,427.4 L 332.5,443.7 L 345.4,458.6 L 359.7,478.5 L 369.3,500.4 L 378.9,521.7 L 378.9,540.1 L 350.2,548.1 L 316.7,565.0 L 288.1,576.4 L 278.5,546.6 L 264.2,501.9 L 245.0,457.2 L 235.5,407.5 L 197.2,372.7 L 144.7,377.7 L 106.4,362.8 L 75.4,300.7 L 56.3,216.2 L 89.7,171.5 Z" fill="#f5f2ea" stroke="#d9d1c2" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 232.1,746.8 L 252.2,738.9 L 273.7,730.4 L 294.3,726.9 L 305.7,715.5 L 311.9,697.1 L 301.0,684.2 L 321.5,674.3 L 339.2,659.4 L 353.5,642.5 L 370.7,621.1 L 377.4,599.7 L 376.5,576.4 L 372.6,556.5 L 378.9,540.1 L 350.2,548.1 L 316.7,565.0 L 288.1,576.4 L 247.4,561.5 L 192.5,556.5 L 154.2,581.4 L 139.9,631.0 L 155.7,690.7 L 178.1,725.4 L 211.6,743.8 Z" fill="#f5f2ea" stroke="#d9d1c2" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 431.4,308.1 L 460.1,283.3 L 503.1,271.8 L 538.0,275.8 L 544.7,298.2 L 527.0,333.0 L 484.0,364.3 L 441.0,354.3 L 430.0,328.0 Z" fill="#f5f2ea" stroke="#d9d1c2" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 402.8,198.8 L 394.6,208.8 L 374.1,216.2 L 356.4,228.1 L 342.1,237.1 L 336.3,246.0 L 331.5,259.9 L 318.2,271.8 L 304.8,278.3 L 296.2,293.2 L 292.8,313.1 L 286.6,331.5 L 292.8,347.9 L 307.2,364.3 L 321.5,377.7 L 329.6,392.6 L 342.1,409.0 L 356.4,423.9 L 370.7,437.3 L 387.0,448.7 L 401.3,458.6 L 413.7,468.6 L 420.4,480.5 L 430.0,493.4 L 439.6,505.4 L 444.3,519.3 L 450.5,541.6 L 458.7,565.0 L 462.5,584.8 L 463.5,606.2 L 466.3,626.1 L 468.2,643.5 L 461.5,662.3 L 456.8,679.2 L 450.5,695.6 L 443.4,710.5 L 420.4,722.0 L 405.1,727.9 L 385.1,738.9 L 361.2,751.8 L 348.7,755.2 L 340.6,765.2 L 334.4,780.1 L 324.9,796.5 L 307.2,807.4 L 286.6,821.3 L 265.6,839.7 L 251.3,843.2 L 246.5,829.8 L 248.4,809.9 L 254.6,790.0 L 261.8,772.6 L 253.2,761.7 L 232.1,753.8 L 232.1,746.8 L 252.2,738.9 L 273.7,730.4 L 294.3,726.9 L 305.7,715.5 L 311.9,697.1 L 301.0,684.2 L 321.5,674.3 L 339.2,659.4 L 353.5,642.5 L 370.7,621.1 L 377.4,599.7 L 376.5,576.4 L 372.6,556.5 L 378.9,540.1 L 378.9,521.7 L 369.3,500.4 L 359.7,478.5 L 345.4,458.6 L 332.5,443.7 L 322.9,427.4 L 303.8,409.0 L 286.6,392.6 L 275.1,374.2 L 262.7,356.3 L 243.6,336.4 L 219.7,319.5 L 208.2,301.7 L 224.5,291.7 L 235.5,274.8 L 224.5,259.9 L 202.0,242.0 L 171.9,230.1 L 157.6,212.2 L 135.1,195.3 L 122.2,157.6 L 136.5,145.7 L 159.0,140.7 L 181.5,135.7 L 206.8,145.7 L 229.3,135.7 L 251.3,117.8 L 272.3,107.9 L 296.2,125.8 L 318.2,132.7 L 337.3,140.7 L 344.0,160.6 L 350.2,178.9 L 370.7,190.4 L 389.9,195.3 Z" fill="#d1fae5" stroke="#34d399" stroke-width="1.05" stroke-linejoin="round"/>
+<path d="M 202.0,755.2 L 211.6,751.8 L 213.0,766.7 L 208.2,773.6 L 202.0,767.7 Z" fill="#d1fae5" stroke="#34d399" stroke-width="1.05" stroke-linejoin="round"/>
+<path d="M 331.5,835.7 L 336.3,835.2 L 337.3,840.2 L 331.1,840.7 Z" fill="#d1fae5" stroke="#34d399" stroke-width="1.05" stroke-linejoin="round"/>
+<path d="M 348.7,234.1 L 356.9,235.1 L 356.4,240.5 L 350.2,239.6 Z" fill="#d1fae5" stroke="#34d399" stroke-width="1.05" stroke-linejoin="round"/>
+<rect x="223.5" y="101.9" width="157.7" height="183.8" fill="none" stroke="#0f766e" stroke-width="1.3" stroke-dasharray="4,3" rx="3"/>
+<text x="385.2" y="111.9" font-size="8.2" font-weight="600" fill="#0f766e">Inset →</text>
+<text x="376.5" y="106.9" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#b5a68c" text-anchor="middle" opacity="0.88">CHINA</text>
+<text x="185.3" y="315.6" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#b5a68c" text-anchor="middle" opacity="0.88">LAOS</text>
+<text x="252.2" y="643.5" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#b5a68c" text-anchor="middle" opacity="0.88">CAMBODIA</text>
+<text x="405.1" y="310.6" font-size="9.0" font-weight="700" letter-spacing="1.2" fill="#6495b3" text-anchor="middle" opacity="0.88">Gulf of</text>
+<text x="405.1" y="335.4" font-size="9.0" font-weight="700" letter-spacing="1.2" fill="#6495b3" text-anchor="middle" opacity="0.88">Tonkin</text>
+<text x="452.9" y="449.7" font-size="9.0" font-weight="700" letter-spacing="1.2" fill="#6495b3" text-anchor="middle" opacity="0.88">EAST SEA /</text>
+<text x="452.9" y="474.5" font-size="8.2" font-weight="700" letter-spacing="1.2" fill="#6495b3" text-anchor="middle" opacity="0.88">SOUTH CHINA SEA</text>
+<path d="M 96.9,787.5 Q 210.3,732.4 336.3,734.7" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6,4"/>
+<path d="M 223.3,744.7 L 214.9,750.1 L 213.4,743.1 Z" fill="#7c3aed" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="102.9" y="781.5" font-size="8.7" font-weight="700" fill="#7c3aed">✈ fr Phuket (1 Mar)</text>
+<path d="M 336.3,734.7 Q 357.7,786.9 333.7,838.0" fill="none" stroke="#7c3aed" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="5,4"/>
+<path d="M 345.8,797.0 L 342.8,787.4 L 350.0,787.9 Z" fill="#7c3aed" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 333.7,838.0 Q 312.3,785.8 336.3,734.7" fill="none" stroke="#7c3aed" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="5,4"/>
+<path d="M 324.3,775.7 L 327.2,785.4 L 320.0,784.9 Z" fill="#7c3aed" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 336.3,734.7 Q 371.1,693.5 422.3,676.2" fill="none" stroke="#d97706" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 383.9,693.8 L 377.9,701.9 L 374.1,695.8 Z" fill="#d97706" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 422.3,676.2 Q 444.8,572.3 410.0,471.8" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6,4"/>
+<path d="M 429.8,563.9 L 434.1,573.0 L 426.9,573.5 Z" fill="#7c3aed" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 410.0,471.8 Q 413.3,476.2 416.5,480.5" fill="none" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 417.0,481.2 L 408.5,475.8 L 414.3,471.5 Z" fill="#d97706" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 416.5,480.5 Q 394.3,471.4 380.8,451.5" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 390.8,463.8 L 400.3,467.2 L 395.6,472.7 Z" fill="#2563eb" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 380.8,451.5 Q 353.7,430.2 334.5,401.6" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 349.9,422.0 L 358.9,426.6 L 353.5,431.4 Z" fill="#2563eb" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 334.5,401.6 Q 326.4,398.5 318.3,395.5" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 319.1,395.8 L 329.2,395.7 L 326.7,402.5 Z" fill="#d97706" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 334.5,401.6 Q 298.7,338.1 301.1,265.2" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 306.4,327.9 L 312.1,336.3 L 305.1,337.9 Z" fill="#2563eb" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 301.1,265.2 Q 295.7,245.3 296.9,224.8" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 296.6,236.7 L 301.0,245.8 L 293.8,246.4 Z" fill="#2563eb" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 296.9,224.8 Q 265.8,185.0 256.2,135.6" fill="none" stroke="#e11d48" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="5,3"/>
+<path d="M 267.2,173.3 L 274.2,180.6 L 267.5,183.4 Z" fill="#e11d48" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 256.2,135.6 Q 324.2,169.9 354.7,239.7" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 324.0,189.0 L 315.1,184.3 L 320.6,179.6 Z" fill="#d97706" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 354.7,239.7 Q 327.9,224.1 296.9,224.8" fill="none" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M 320.6,226.6 L 330.6,225.4 L 328.9,232.4 Z" fill="#0f766e" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 296.9,224.8 Q 389.1,154.7 503.1,134.2" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6,4"/>
+<path d="M 416.0,158.3 L 408.6,165.1 L 406.0,158.4 Z" fill="#7c3aed" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="497.1" y="127.2" font-size="8.6" font-weight="700" fill="#7c3aed" text-anchor="end">✈ Taipei (12 Apr)</text>
+<circle cx="336.3" cy="734.7" r="8.2" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+<text x="336.3" y="737.7" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="324.3" y="738.7" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="end" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Saigon · 5n</text>
+<circle cx="333.7" cy="838.0" r="8.2" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+<text x="333.7" y="841.0" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="345.7" y="842.0" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="start" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Con Dao · 4n</text>
+<circle cx="422.3" cy="676.2" r="8.2" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+<text x="422.3" y="679.2" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="410.3" y="680.2" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="end" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Da Lat · 3n</text>
+<circle cx="416.5" cy="480.5" r="8.2" fill="#d97706" stroke="#ffffff" stroke-width="1.8"/>
+<text x="416.5" y="483.5" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="428.5" y="485.5" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="start" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Hoi An · 6n</text>
+<circle cx="380.8" cy="451.5" r="8.2" fill="#d97706" stroke="#ffffff" stroke-width="1.8"/>
+<text x="380.8" y="454.5" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="392.8" y="455.5" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="start" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Hue · 3n</text>
+<circle cx="318.3" cy="395.5" r="8.2" fill="#d97706" stroke="#ffffff" stroke-width="1.8"/>
+<text x="318.3" y="398.5" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="306.3" y="392.5" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="end" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Phong Nha · 2n</text>
+<circle cx="301.1" cy="265.2" r="8.2" fill="#059669" stroke="#ffffff" stroke-width="1.8"/>
+<text x="301.1" y="268.2" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="290.1" y="270.2" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="end" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Ninh Binh · 3n</text>
+<circle cx="296.9" cy="224.8" r="8.2" fill="#059669" stroke="#ffffff" stroke-width="1.8"/>
+<text x="296.9" y="227.8" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<text x="285.9" y="221.8" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="end" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Hanoi · 5+1n</text>
+<circle cx="256.2" cy="135.6" r="8.2" fill="#059669" stroke="#ffffff" stroke-width="1.8"/>
+<text x="256.2" y="138.6" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+<text x="256.2" y="121.6" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Ha Giang · 4n</text>
+<circle cx="354.7" cy="239.7" r="8.2" fill="#059669" stroke="#ffffff" stroke-width="1.8"/>
+<text x="354.7" y="242.7" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">11</text>
+<text x="366.7" y="244.7" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="start" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Cat Ba · 5n</text>
+<circle cx="410.0" cy="471.8" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+<text x="400.0" y="466.8" font-size="8.2" font-weight="600" fill="#475569" text-anchor="end" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">DAD ✈</text>
+<circle cx="334.5" cy="401.6" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+<text x="343.5" y="405.6" font-size="8.2" font-weight="600" fill="#475569" text-anchor="start" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">Dong Hoi rail</text>
+</g>
+<rect x="586" y="82" width="410" height="350" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#panelShadow)"/>
+<text x="600" y="101" font-size="12" font-weight="700" fill="#0f172a">Northern Vietnam Zoom · Loop &amp; Bay Detail</text>
+<rect x="592" y="108" width="398" height="318" rx="8" fill="url(#sea)" stroke="#cbd5e1" stroke-width="0.8"/>
+<g clip-path="url(#insetClip)">
+<path d="M 384.8,25.1 L 1228.8,25.1 L 1228.8,284.0 L 1090.7,284.0 L 1039.5,267.0 L 996.1,275.5 L 956.6,275.5 L 935.3,269.5 L 903.8,261.1 L 869.9,241.5 L 859.6,210.1 L 848.6,176.2 L 817.0,162.6 L 780.7,150.7 L 741.3,120.2 L 706.6,137.2 L 670.3,167.7 L 633.2,184.7 L 591.4,167.7 L 554.4,176.2 L 517.3,184.7 L 493.6,205.0 L 440.0,228.8 L 384.8,305.2 Z" fill="#f5f2ea" stroke="#d9d1c2" stroke-width="0.7"/>
+<path d="M 493.6,205.0 L 514.9,269.5 L 552.0,298.4 L 575.7,329.0 L 625.4,349.3 L 662.4,379.9 L 680.6,405.3 L 662.4,434.2 L 635.6,451.2 L 654.5,481.7 L 694.0,510.6 L 725.5,544.5 L 746.0,575.1 L 765.0,606.5 L 793.4,634.5 L 824.9,665.9 L 840.7,693.9 L 862.0,719.3 L 885.7,753.3 L 901.4,790.6 L 917.2,827.1 L 917.2,858.5 L 869.9,872.1 L 814.7,900.9 L 767.3,920.5 L 751.6,869.5 L 727.9,793.2 L 696.3,716.8 L 680.6,631.9 L 617.5,572.5 L 530.7,581.0 L 467.6,555.5 L 416.3,449.5 L 384.8,305.2 L 440.0,228.8 Z" fill="#f5f2ea" stroke="#d9d1c2" stroke-width="0.7"/>
+<path d="M 956.6,275.5 L 943.2,292.5 L 909.3,305.2 L 880.1,325.6 L 856.5,340.8 L 847.0,356.1 L 839.1,379.9 L 817.0,400.2 L 794.9,411.3 L 780.7,436.7 L 775.2,470.7 L 765.0,502.1 L 775.2,530.1 L 798.9,558.1 L 822.6,581.0 L 836.0,606.5 L 856.5,634.5 L 880.1,659.9 L 903.8,682.8 L 930.6,702.4 L 954.3,719.3 L 974.8,736.3 L 985.8,756.7 L 1001.6,778.7 L 1017.4,799.1 L 1025.3,822.9 L 1035.5,861.1 L 1048.9,900.9 L 1055.2,934.9 L 1056.8,971.4 L 1061.6,1005.3 L 1064.7,1035.0 L 1053.7,1067.3 L 1045.8,1096.1 L 1035.5,1124.1 L 1023.7,1149.6 L 985.8,1169.1 L 960.6,1179.3 L 927.5,1198.0 L 888.0,1220.0 L 867.5,1226.0 L 854.1,1242.9 L 843.8,1268.4 L 828.1,1296.4 L 798.9,1315.1 L 765.0,1338.8 L 730.3,1370.2 L 706.6,1376.2 L 698.7,1353.3 L 701.9,1319.3 L 712.1,1285.4 L 724.0,1255.7 L 709.8,1237.0 L 675.0,1223.4 L 675.0,1211.5 L 708.2,1198.0 L 743.7,1183.5 L 777.6,1177.6 L 796.5,1158.1 L 806.8,1126.7 L 788.6,1104.6 L 822.6,1087.6 L 851.7,1062.2 L 875.4,1033.3 L 903.8,996.8 L 914.8,960.3 L 913.3,920.5 L 907.0,886.5 L 917.2,858.5 L 917.2,827.1 L 901.4,790.6 L 885.7,753.3 L 862.0,719.3 L 840.7,693.9 L 824.9,665.9 L 793.4,634.5 L 765.0,606.5 L 746.0,575.1 L 725.5,544.5 L 694.0,510.6 L 654.5,481.7 L 635.6,451.2 L 662.4,434.2 L 680.6,405.3 L 662.4,379.9 L 625.4,349.3 L 575.7,329.0 L 552.0,298.4 L 514.9,269.5 L 493.6,205.0 L 517.3,184.7 L 554.4,176.2 L 591.4,167.7 L 633.2,184.7 L 670.3,167.7 L 706.6,137.2 L 741.3,120.2 L 780.7,150.7 L 817.0,162.6 L 848.6,176.2 L 859.6,210.1 L 869.9,241.5 L 903.8,261.1 L 935.3,269.5 Z" fill="#d1fae5" stroke="#34d399" stroke-width="1.1"/>
+<path d="M 867.5,335.7 L 880.9,337.4 L 880.1,346.8 L 869.9,345.1 Z" fill="#d1fae5" stroke="#34d399" stroke-width="1.1"/>
+<path d="M 714.8,167.4 L 716.2,146.9 L 726.9,142.2 L 744.5,129.1 L 748.8,132.5 L 748.6,138.9 L 733.0,159.6 L 714.8,167.4" fill="none" stroke="#059669" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="744.5" cy="129.1" r="2.6" fill="#059669" stroke="#fff" stroke-width="0.9"/>
+<text x="744.5" y="122.1" font-size="8.0" font-weight="600" fill="#065f46" text-anchor="middle" stroke="#fff" stroke-width="2.2" paint-order="stroke">Dong Van</text>
+<circle cx="748.8" cy="132.5" r="2.6" fill="#059669" stroke="#fff" stroke-width="0.9"/>
+<text x="756.8" y="130.5" font-size="8.0" font-weight="600" fill="#065f46" text-anchor="start" stroke="#fff" stroke-width="2.2" paint-order="stroke">Ma Pi Leng</text>
+<circle cx="748.6" cy="138.9" r="2.6" fill="#059669" stroke="#fff" stroke-width="0.9"/>
+<text x="756.6" y="143.9" font-size="8.0" font-weight="600" fill="#065f46" text-anchor="start" stroke="#fff" stroke-width="2.2" paint-order="stroke">Meo Vac</text>
+<path d="M 779.2,428.2 Q 782.0,408.1 788.9,388.9" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 784.8,401.3 L 786.0,411.3 L 779.0,409.5 Z" fill="#2563eb" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 788.9,388.9 Q 779.8,354.9 781.9,319.8" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 781.8,346.0 L 786.2,355.0 L 779.0,355.6 Z" fill="#2563eb" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 781.9,319.8 Q 723.9,254.4 714.8,167.4" fill="none" stroke="#e11d48" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="6,4"/>
+<path d="M 732.8,241.1 L 739.8,248.4 L 733.1,251.2 Z" fill="#e11d48" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 714.8,167.4 Q 811.7,234.7 867.5,338.7" fill="none" stroke="#d97706" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M 812.3,256.5 L 803.5,251.7 L 809.0,247.0 Z" fill="#d97706" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 867.5,338.7 Q 872.4,342.0 877.3,345.3" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 877.7,345.5 L 867.9,343.3 L 871.9,337.3 Z" fill="#0f766e" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 877.3,345.3 Q 833.2,319.2 781.9,319.8" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 824.4,324.1 L 834.4,322.9 L 832.7,329.9 Z" fill="#d97706" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="788.9" cy="388.9" r="8.4" fill="#059669" stroke="#ffffff" stroke-width="1.8"/>
+<text x="788.9" y="391.9" font-size="7.2" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="778.9" y="392.9" font-size="9.0" font-weight="700" fill="#0f172a" text-anchor="end" stroke="#ffffff" stroke-width="2.6" paint-order="stroke">Ninh Binh (24–27 Mar)</text>
+<circle cx="781.9" cy="319.8" r="10.2" fill="#059669" stroke="#ffffff" stroke-width="1.8"/>
+<text x="781.9" y="322.8" font-size="7.2" font-weight="700" fill="#ffffff" text-anchor="middle">8/12</text>
+<text x="769.9" y="322.8" font-size="9.0" font-weight="700" fill="#0f172a" text-anchor="end" stroke="#ffffff" stroke-width="2.6" paint-order="stroke">Hanoi (5n + 1n exit)</text>
+<circle cx="714.8" cy="167.4" r="8.4" fill="#059669" stroke="#ffffff" stroke-width="1.8"/>
+<text x="714.8" y="170.4" font-size="7.2" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+<text x="702.8" y="171.4" font-size="9.0" font-weight="700" fill="#0f172a" text-anchor="end" stroke="#ffffff" stroke-width="2.6" paint-order="stroke">Ha Giang City (2–6 Apr)</text>
+<circle cx="877.3" cy="345.3" r="8.4" fill="#059669" stroke="#ffffff" stroke-width="1.8"/>
+<text x="877.3" y="348.3" font-size="7.2" font-weight="700" fill="#ffffff" text-anchor="middle">11</text>
+<text x="871.3" y="364.3" font-size="9.0" font-weight="700" fill="#0f172a" text-anchor="middle" stroke="#ffffff" stroke-width="2.6" paint-order="stroke">Cat Ba (6–11 Apr)</text>
+<circle cx="867.5" cy="338.7" r="3.2" fill="#0f766e" stroke="#fff" stroke-width="1"/>
+<text x="861.5" y="331.7" font-size="7.4" font-weight="600" fill="#0f766e" text-anchor="end" stroke="#fff" stroke-width="2" paint-order="stroke">Dong Bai Pier</text>
+<text x="974" y="414" font-size="7.8" fill="#64748b" text-anchor="end">Lan Ha Bay kayaks &amp; snorkel</text>
+</g>
+<rect x="586" y="446" width="410" height="222" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#panelShadow)"/>
+<text x="602" y="472" font-size="13.5" font-weight="700" fill="#0f172a">Accommodation Strategy (No Hostels / Dorms)</text>
+<line x1="602" y1="482" x2="980" y2="482" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="610" cy="501" r="4.5" fill="#2563eb"/>
+<text x="622" y="504" font-size="10.4" font-weight="700" fill="#1e293b">Self-catering apts (cook + veg shopping)</text>
+<text x="622" y="518" font-size="9.3" fill="#475569">Saigon (5n) · Da Lat (3n) · Hoi An (6n) · Hanoi (5n)</text>
+<circle cx="610" cy="539" r="4.5" fill="#d97706"/>
+<text x="622" y="542" font-size="10.4" font-weight="700" fill="#1e293b">Private guesthouses / boutique rooms</text>
+<text x="622" y="556" font-size="9.3" fill="#475569">Con Dao (4n) · Hue (3n) · Cat Ba (5n) · Hanoi exit (1n)</text>
+<circle cx="610" cy="577" r="4.5" fill="#059669"/>
+<text x="622" y="580" font-size="10.4" font-weight="700" fill="#1e293b">Private riverside / karst bungalows</text>
+<text x="622" y="594" font-size="9.3" fill="#475569">Phong Nha (2n — book early!) · Ninh Binh (3n)</text>
+<circle cx="610" cy="615" r="4.5" fill="#e11d48"/>
+<text x="622" y="618" font-size="10.4" font-weight="700" fill="#1e293b">Loop private rooms &amp; sleeper cabin</text>
+<text x="622" y="632" font-size="9.3" fill="#475569">Ha Giang Loop homestays (4n) · VIP 2-berth bus (1n)</text>
+<text x="602" y="656" font-size="8.6" fill="#64748b">Profile fit: quiet side-streets (low traffic), kitchen access, walkable to fresh markets &amp; cafés.</text>
+<rect x="586" y="682" width="410" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#panelShadow)"/>
+<text x="602" y="708" font-size="13.5" font-weight="700" fill="#0f172a">Critical Transport &amp; Booking Flags</text>
+<line x1="602" y1="718" x2="980" y2="718" stroke="#e2e8f0" stroke-width="1"/>
+<text x="602" y="739" font-size="9.6" fill="#1e293b"><tspan font-weight="700">1. Con Dao flights (ATR-72):</tspan> Most constrained seats. Book 6–10w out.</text>
+<text x="602" y="760" font-size="9.6" fill="#1e293b"><tspan font-weight="700">   Ferry backup:</tspan> Tran De (2–2.5h) or Vung Tau (3.5–4h) fast cat.</text>
+<text x="602" y="781" font-size="9.6" fill="#1e293b"><tspan font-weight="700">2. Da Lat → Da Nang (13 Mar):</tspan> 1h20 flight saves 12–14h overland bus.</text>
+<text x="602" y="802" font-size="9.6" fill="#1e293b"><tspan font-weight="700">3. Dong Hoi rail hub:</tspan> Use Reunification Express for Hue &amp; Ninh Binh.</text>
+<text x="602" y="823" font-size="9.6" fill="#1e293b"><tspan font-weight="700">4. Ha Giang → Cat Ba (6 Apr):</tspan> Full day (11–12h). Direct sleeper or via Hanoi.</text>
+<text x="602" y="844" font-size="9.6" fill="#1e293b"><tspan font-weight="700">5. Vietnam e-Visa:</tspan> 90-day single-entry (apply 2–4w pre-1 Mar).</text>
+<text x="602" y="870" font-size="8.6" font-weight="600" fill="#059669">✓ Zero major Vietnam public holidays in 1 Mar – 12 Apr 2027.</text>
+<rect x="1012" y="82" width="438" height="800" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#panelShadow)"/>
+<text x="1030" y="110" font-size="15.0" font-weight="700" fill="#0f172a">All Stops · Dates, Stays &amp; Transport</text>
+<text x="1030" y="127" font-size="9.5" fill="#64748b">12 blocks · 10 unique bases · 42 nights contiguous</text>
+<line x1="1030" y1="137" x2="1432" y2="137" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1040" cy="171" r="10.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="174.5" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="1058" y="166" font-size="11.2" font-weight="700" fill="#0f172a">Saigon (HCMC) <tspan font-size="9.3" font-weight="600" fill="#2563eb">· 5n</tspan></text>
+<text x="1432" y="166" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Mon 1 – Sat 6 Mar</text>
+<text x="1058" y="180" font-size="8.7" fill="#334155">🛏 Self-catering apt · District 3 / Binh Thanh</text>
+<text x="1058" y="193" font-size="8.5" fill="#64748b">⇄ In: ✈ Phuket (VJ808) · Out: ✈ Con Dao (ATR-72)</text>
+<circle cx="1040" cy="231.5" r="10.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="235.0" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="1058" y="226.5" font-size="11.2" font-weight="700" fill="#0f172a">Con Dao (Con Son) <tspan font-size="9.3" font-weight="600" fill="#2563eb">· 4n</tspan></text>
+<text x="1432" y="226.5" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Sat 6 – Wed 10 Mar</text>
+<text x="1058" y="240.5" font-size="8.7" fill="#334155">🛏 Private boutique room / villa · Con Son Town</text>
+<text x="1058" y="253.5" font-size="8.5" fill="#64748b">⇄ In/Out: ✈ SGN (~1h) · Backup: ferry Vung Tau/Tran De</text>
+<circle cx="1040" cy="292.0" r="10.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="295.5" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="1058" y="287.0" font-size="11.2" font-weight="700" fill="#0f172a">Da Lat <tspan font-size="9.3" font-weight="600" fill="#2563eb">· 3n</tspan></text>
+<text x="1432" y="287.0" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Wed 10 – Sat 13 Mar</text>
+<text x="1058" y="301.0" font-size="8.7" fill="#334155">🛏 Private villa/apt w/ kitchen · Quiet outer ward</text>
+<text x="1058" y="314.0" font-size="8.5" fill="#64748b">⇄ In: ✈ SGN + 7h limo/bus · Out: ✈ Da Nang (1h20)</text>
+<circle cx="1040" cy="352.5" r="10.0" fill="#d97706" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="356.0" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="1058" y="347.5" font-size="11.2" font-weight="700" fill="#0f172a">Hoi An <tspan font-size="9.3" font-weight="600" fill="#d97706">· 6n</tspan></text>
+<text x="1432" y="347.5" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Sat 13 – Fri 19 Mar</text>
+<text x="1058" y="361.5" font-size="8.7" fill="#334155">🛏 Self-catering apt/homestay · Cam Thanh / An Bang</text>
+<text x="1058" y="374.5" font-size="8.5" fill="#64748b">⇄ In: 45m road fr DAD · Out: 3h car/bus or rail fr DAD</text>
+<circle cx="1040" cy="413.0" r="10.0" fill="#d97706" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="416.5" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="1058" y="408.0" font-size="11.2" font-weight="700" fill="#0f172a">Hue <tspan font-size="9.3" font-weight="600" fill="#d97706">· 3n</tspan></text>
+<text x="1432" y="408.0" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Fri 19 – Mon 22 Mar</text>
+<text x="1058" y="422.0" font-size="8.7" fill="#334155">🛏 Self-catering apt / quiet guesthouse · South bank</text>
+<text x="1058" y="435.0" font-size="8.5" fill="#64748b">⇄ In: Hai Van pass / train · Out: Train → Dong Hoi (3h)</text>
+<circle cx="1040" cy="473.5" r="10.0" fill="#d97706" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="477.0" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="1058" y="468.5" font-size="11.2" font-weight="700" fill="#0f172a">Phong Nha <tspan font-size="9.3" font-weight="600" fill="#d97706">· 2n</tspan></text>
+<text x="1432" y="468.5" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Mon 22 – Wed 24 Mar</text>
+<text x="1058" y="482.5" font-size="8.7" fill="#334155">🛏 Private riverside bungalow · Son Trach village</text>
+<text x="1058" y="495.5" font-size="8.5" fill="#64748b">⇄ In: 45m taxi fr Dong Hoi · Out: Night/day train → NB</text>
+<circle cx="1040" cy="534.0" r="10.0" fill="#059669" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="537.5" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="1058" y="529.0" font-size="11.2" font-weight="700" fill="#0f172a">Ninh Binh (Tam Coc) <tspan font-size="9.3" font-weight="600" fill="#059669">· 3n</tspan></text>
+<text x="1432" y="529.0" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Wed 24 – Sat 27 Mar</text>
+<text x="1058" y="543.0" font-size="8.7" fill="#334155">🛏 Private bungalow/homestay · Trang An / outer Tam Coc</text>
+<text x="1058" y="556.0" font-size="8.5" fill="#64748b">⇄ In: Train/bus fr Dong Hoi · Out: 2h train/limo → HAN</text>
+<circle cx="1040" cy="594.5" r="10.0" fill="#059669" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="598.0" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<text x="1058" y="589.5" font-size="11.2" font-weight="700" fill="#0f172a">Hanoi (Leg 1) <tspan font-size="9.3" font-weight="600" fill="#059669">· 5n</tspan></text>
+<text x="1432" y="589.5" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Sat 27 Mar – Thu 1 Apr</text>
+<text x="1058" y="603.5" font-size="8.7" fill="#334155">🛏 Self-catering apt · Tay Ho (West Lake) / Truc Bach</text>
+<text x="1058" y="616.5" font-size="8.5" fill="#64748b">⇄ In: 2h rail/limo fr NB · Out: Sleeper bus → Ha Giang</text>
+<circle cx="1040" cy="655.0" r="10.0" fill="#e11d48" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="658.5" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+<text x="1058" y="650.0" font-size="11.2" font-weight="700" fill="#0f172a">Overnight Sleeper <tspan font-size="9.3" font-weight="600" fill="#e11d48">· 1n</tspan></text>
+<text x="1432" y="650.0" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Thu 1 – Fri 2 Apr</text>
+<text x="1058" y="664.0" font-size="8.7" fill="#334155">🛏 Double cabin VIP sleeper bus (Hanoi → Ha Giang)</text>
+<text x="1058" y="677.0" font-size="8.5" fill="#64748b">⇄ Dep ~21:00 Hanoi → Arr ~04:00 Ha Giang (6–7h)</text>
+<circle cx="1040" cy="715.5" r="10.0" fill="#059669" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="719.0" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+<text x="1058" y="710.5" font-size="11.2" font-weight="700" fill="#0f172a">Ha Giang Loop <tspan font-size="9.3" font-weight="600" fill="#059669">· 4n</tspan></text>
+<text x="1432" y="710.5" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Fri 2 – Tue 6 Apr</text>
+<text x="1058" y="724.5" font-size="8.7" fill="#334155">🛏 Private rooms · HG City / Dong Van / Meo Vac</text>
+<text x="1058" y="737.5" font-size="8.5" fill="#64748b">⇄ Loop: 4 days karst circuit · Out: Bus → Cat Ba (full day)</text>
+<circle cx="1040" cy="776.0" r="10.0" fill="#059669" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="779.5" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">11</text>
+<text x="1058" y="771.0" font-size="11.2" font-weight="700" fill="#0f172a">Cat Ba Island <tspan font-size="9.3" font-weight="600" fill="#059669">· 5n</tspan></text>
+<text x="1432" y="771.0" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Tue 6 – Sun 11 Apr</text>
+<text x="1058" y="785.0" font-size="8.7" fill="#334155">🛏 Private balcony room/apt · Quiet cove / outer town</text>
+<text x="1058" y="798.0" font-size="8.5" fill="#64748b">⇄ In: Bus + Dong Bai ferry · Out: Speedboat + bus → HAN</text>
+<circle cx="1040" cy="836.5" r="10.0" fill="#059669" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1040" y="840.0" font-size="8.2" font-weight="700" fill="#ffffff" text-anchor="middle">12</text>
+<text x="1058" y="831.5" font-size="11.2" font-weight="700" fill="#0f172a">Hanoi (Exit Buffer) <tspan font-size="9.3" font-weight="600" fill="#059669">· 1n</tspan></text>
+<text x="1432" y="831.5" font-size="9.0" font-weight="600" fill="#475569" text-anchor="end">Sun 11 – Mon 12 Apr</text>
+<text x="1058" y="845.5" font-size="8.7" fill="#334155">🛏 Private hotel room · Old Quarter edge or near Noi Bai</text>
+<text x="1058" y="858.5" font-size="8.5" fill="#64748b">⇄ In: 2.5–3h fr Cat Ba · Out: ✈ Taipei (Mon 12 Apr)</text>
+<rect x="30" y="898" width="1420" height="112" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#panelShadow)"/>
+<path d="M 50,932 L 82,932" fill="none" stroke="#7c3aed" stroke-width="3.0" stroke-linecap="round" stroke-dasharray="6,4"/>
+<path d="M 70,932 L 63,935.2 L 63,928.8 Z" fill="#7c3aed"/>
+<text x="90" y="936" font-size="10.4" fill="#334155">Flights (Phuket→SGN, SGN↔VCS, DLI→DAD, HAN→TPE)</text>
+<path d="M 395,932 L 427,932" fill="none" stroke="#2563eb" stroke-width="3.0" stroke-linecap="round"/>
+<path d="M 415,932 L 408,935.2 L 408,928.8 Z" fill="#2563eb"/>
+<text x="435" y="936" font-size="10.4" fill="#334155">Rail (Reunification Express / Dong Hoi / NB)</text>
+<path d="M 695,932 L 727,932" fill="none" stroke="#d97706" stroke-width="3.0" stroke-linecap="round"/>
+<path d="M 715,932 L 708,935.2 L 708,928.8 Z" fill="#d97706"/>
+<text x="735" y="936" font-size="10.4" fill="#334155">Road (Limousine / Bus / Car)</text>
+<path d="M 930,932 L 962,932" fill="none" stroke="#e11d48" stroke-width="3.0" stroke-linecap="round" stroke-dasharray="5,3"/>
+<path d="M 950,932 L 943,935.2 L 943,928.8 Z" fill="#e11d48"/>
+<text x="970" y="936" font-size="10.4" fill="#334155">Overnight Sleeper Bus (HAN→HG)</text>
+<path d="M 1175,932 L 1207,932" fill="none" stroke="#0f766e" stroke-width="3.0" stroke-linecap="round"/>
+<path d="M 1195,932 L 1188,935.2 L 1188,928.8 Z" fill="#0f766e"/>
+<text x="1215" y="936" font-size="10.4" fill="#334155">Ferry / Speedboat (Dong Bai↔Cat Ba)</text>
+<line x1="50" y1="954" x2="1430" y2="954" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="58" cy="977" r="5.5" fill="#2563eb"/><text x="69" y="981" font-size="10.6" fill="#334155"><tspan font-weight="700">South (12n):</tspan> Saigon 5 · Con Dao 4 · Da Lat 3</text>
+<circle cx="380" cy="977" r="5.5" fill="#d97706"/><text x="391" y="981" font-size="10.6" fill="#334155"><tspan font-weight="700">Central (11n):</tspan> Hoi An 6 · Hue 3 · Phong Nha 2</text>
+<circle cx="710" cy="977" r="5.5" fill="#059669"/><text x="721" y="981" font-size="10.6" fill="#334155"><tspan font-weight="700">North + Transit (19n):</tspan> Ninh Binh 3 · Hanoi 5+1 · Sleeper 1 · Ha Giang 4 · Cat Ba 5</text>
+<text x="50" y="999" font-size="9.5" fill="#64748b">Vegetarian / plant-based ("chay", "không nước mắm") · Private rooms &amp; self-catering only · Active hiking, kayaking, diving &amp; cycling focus · Companion guide: vietnam-drilldown.md · KML: vietnam-route.kml</text>
+</svg>
