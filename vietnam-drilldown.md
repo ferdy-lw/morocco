@@ -6,7 +6,7 @@ Part of the [Australia → Morocco Overland 2027](morocco-overland-2027.md) rout
 
 ![Vietnam Drill-Down Route Map](vietnam-route-map.svg)
 
-*Interactive assets: [vietnam-route-map.svg](vietnam-route-map.svg) (open in a browser for full zoom) · [vietnam-route.kml](vietnam-route.kml) (import into Google My Maps / Google Earth).*
+*Map: [vietnam-route-map.svg](vietnam-route-map.svg) (open in a browser for full zoom; base map © OpenStreetMap contributors, tiles embedded, with English place names).*
 
 ---
 
@@ -27,7 +27,7 @@ Every window is `[arrival, departure)`. Zero Vietnam public holidays fall betwee
 | 9 | **Overnight Sleeper Bus** | Thu 1 – Fri 2 Apr | 1 | Transit | VIP 2-berth double cabin bus | — |
 | 10 | **Ha Giang Loop** | Fri 2 – Tue 6 Apr | 4 | North | Private homestay / guesthouse rooms | 22–26 / 15–19 °C *(cooler at elevation)* |
 | 11 | **Cat Ba Island** | Tue 6 – Sun 11 Apr | 5 | North | Private balcony room / apt | 24–27 / 18–21 °C |
-| 12 | **Hanoi (Leg 2 / Exit Buffer)** | Sun 11 – Mon 12 Apr | 1 | North | Private hotel room | 24–27 / 18–21 °C |
+| 12 | **Hanoi (Leg 2 / Exit Buffer)** | Sun 11 – Mon 12 Apr | 1 | North | Private room | 24–27 / 18–21 °C |
 | | **Total** | **1 Mar – 12 Apr** | **42** | | **10 unique bases** | |
 
 ---
@@ -113,7 +113,7 @@ Profile rules applied everywhere: **private room / self-catering apartment only*
 - **Target neighbourhood:** **Tây Hồ (West Lake)** or **Trúc Bạch** peninsula — lakeside morning walks, low motorbike chaos, great specialty coffee/bakeries, modern art galleries, and fresh produce shops. (Easy Grab/bus ride into Old Quarter.)
 - **Food & groceries:** Fantastic *chay* buffets, vegan *phở*, egg coffee, fresh bakeries, and supermarkets (WinMart / L's Place) for self-catering.
 - **Focus:** Hoàn Kiếm at dawn, Old Quarter alleys, Temple of Literature, Fine Arts Museum, Train Street, West Lake cycling loop.
-- **Booking lead:** 3–6 weeks ahead. *(Check whether your Ha Giang operator can store large packs, or leave a small bag with your Hanoi Leg 2 hotel if booked.)*
+- **Booking lead:** 3–6 weeks ahead. *(Check whether your Ha Giang operator can store large packs, or leave a small bag with your Hanoi Leg 2 accommodation if booked.)*
 
 ### 9. Overnight VIP Sleeper Bus → Ha Giang (Thu 1 – Fri 2 Apr · 1 night)
 - **Requirement:** **Double "palace" cabin** (enclosed curtain berth for two, lower deck, ~21:00 departure). Bring earplugs, eye mask, and a light layer (A/C runs cold).
@@ -132,7 +132,7 @@ Profile rules applied everywhere: **private room / self-catering apartment only*
 - **Booking lead:** 2–3 weeks ahead.
 
 ### 12. Hanoi — Leg 2 / Exit Buffer (Sun 11 – Mon 12 Apr · 1 night)
-- **Stay requirement:** **Private hotel room** with easy airport access — either a quiet **Tây Hồ / Trúc Bạch** hotel (great last evening by the lake, 30–35 min to HAN) or a modern boutique hotel near Nội Bài (only needed if booking a 06:00–07:00 flight to Taipei).
+- **Stay requirement:** **Private room** with easy airport access — either a quiet **Tây Hồ / Trúc Bạch** place (great last evening by the lake, 30–35 min to HAN) or a modern boutique room near Nội Bài (only needed if booking a 06:00–07:00 flight to Taipei). *No specific property has been picked yet — choose against these requirements.*
 - **Outbound:** Direct flight **Hanoi → Taipei (Mon 12 Apr)** (~3 h).
 
 ---

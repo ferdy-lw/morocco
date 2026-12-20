@@ -6,7 +6,7 @@ Part of the [Australia → Morocco Overland 2027](morocco-overland-2027.md) rout
 
 ![Thailand Drill-Down Route Map](thailand-route-map.svg)
 
-*Interactive assets: [thailand-route-map.svg](thailand-route-map.svg) (open in a browser for full zoom; base map © OpenStreetMap contributors, tiles embedded) · [thailand-route.kml](thailand-route.kml) (import into Google My Maps / Google Earth). Note the geography on the map: Krabi/Railay and Phuket are on the **Andaman Sea (west) coast** of the Malay Peninsula — the Gulf of Thailand is the east coast, north of Surat Thani/Ko Samui.*
+*Map: [thailand-route-map.svg](thailand-route-map.svg) (open in a browser for full zoom; base map © OpenStreetMap contributors, tiles embedded). Note the geography on the map: Krabi/Railay and Phuket are on the **Andaman Sea (west) coast** of the Malay Peninsula — the Gulf of Thailand is the east coast, north of Surat Thani/Ko Samui.*
 
 ---
 
