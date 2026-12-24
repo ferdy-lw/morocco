@@ -19,14 +19,14 @@ Every window is `[arrival, departure)`. Zero Vietnam public holidays fall betwee
 | 1 | **Saigon (Ho Chi Minh City)** | Mon 1 – Sat 6 Mar | 5 | South | Self-catering apartment | 34–35 / 25 °C |
 | 2 | **Con Dao (Con Son Island)** | Sat 6 – Wed 10 Mar | 4 | South | Private boutique room / villa | 30–31 / 24–25 °C *(sea ~27 °C)* |
 | 3 | **Da Lat** | Wed 10 – Sat 13 Mar | 3 | South | Private villa / apt w/ kitchen | 24–26 / 14–16 °C *(1,500 m)* |
-| 4 | **Hoi An** | Sat 13 – Fri 19 Mar | 6 | Central | Self-catering apt / homestay | 28–30 / 21–22 °C |
+| 4 | **Hoi An (Da Nang)** | Sat 13 – Fri 19 Mar | 6 | Central | Self-catering apt / homestay | 28–30 / 21–22 °C |
 | 5 | **Hue** | Fri 19 – Mon 22 Mar | 3 | Central | Self-catering apt / quiet guesthouse | 28–30 / 21–22 °C |
 | 6 | **Phong Nha (Son Trach)** | Mon 22 – Wed 24 Mar | 2 | Central | Private riverside bungalow | 27–29 / 18–20 °C |
 | 7 | **Ninh Binh (Tam Coc / Trang An)** | Wed 24 – Sat 27 Mar | 3 | North | Private bungalow / homestay | 23–26 / 17–19 °C |
 | 8 | **Hanoi (Leg 1)** | Sat 27 Mar – Thu 1 Apr | 5 | North | Self-catering apartment | 23–25 / 17–19 °C |
 | 9 | **Overnight Sleeper Bus** | Thu 1 – Fri 2 Apr | 1 | Transit | VIP 2-berth double cabin bus | — |
-| 10 | **Ha Giang Loop** | Fri 2 – Tue 6 Apr | 4 | North | Private homestay / guesthouse rooms | 22–26 / 15–19 °C *(cooler at elevation)* |
-| 11 | **Cat Ba Island** | Tue 6 – Sun 11 Apr | 5 | North | Private balcony room / apt | 24–27 / 18–21 °C |
+| 10 | **Ha Giang Loop** or **Sa Pa (3 day hike)**| Fri 2 – Tue 6 Apr | 4 | North | Private homestay / guesthouse rooms | 22–26 / 15–19 °C *(cooler at elevation)* |
+| 11 | **Cat Ba Island** Ha Long bay - Hera Cruises | Tue 6 – Sun 11 Apr | 5 | North | Private balcony room / apt | 24–27 / 18–21 °C |
 | 12 | **Hanoi (Leg 2 / Exit Buffer)** | Sun 11 – Mon 12 Apr | 1 | North | Private room | 24–27 / 18–21 °C |
 | | **Total** | **1 Mar – 12 Apr** | **42** | | **10 unique bases** | |
 

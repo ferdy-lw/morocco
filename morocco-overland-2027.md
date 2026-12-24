@@ -112,7 +112,7 @@ Unique bases counted once even if revisited (Hanoi, Taipei, Tashkent, Almaty, Bi
 | Saigon | Vietnam | Ben Thanh & Binh Tay markets · War Remnants Museum · Cu Chi tunnels · Mekong Delta day trip · District 4 food crawl |
 | Con Dao | Vietnam | Con Son island history · Dam Trau beach · **diving/snorkelling at Hon Bay Canh & Hon Cau** · quiet coastal cycling · sea-turtle nesting is May–Sep, so March is for reefs/coral |
 | Da Lat | Vietnam | Cool highland air · coffee & tea farms · Xuan Huong Lake · Datanla falls · **Lang Biang hike** · French villas & night market |
-| Hoi An | Vietnam | Old Town · My Son sanctuary · An Bang beach · rice-paddy cycling · **Cham Islands snorkel/dive day** |
+| Hoi An (Da Nang) | Vietnam | Old Town · My Son sanctuary · An Bang beach · rice-paddy cycling · **Cham Islands snorkel/dive day** |
 | Hue | Vietnam | Imperial Citadel · Thien Mu pagoda · Tu Duc & Khai Dinh tombs · Perfume River boat |
 | Phong Nha | Vietnam | Phong Nha-Ke Bang karst · **Paradise Cave & Phong Nha Cave** · Botanic Garden walk · bicycle village lanes · cave boat trips |
 | Ninh Binh | Vietnam | Trang An boat trip · **Hang Mua ridge walk** · Tam Coc cycling · Bai Dinh pagoda · Cuc Phuong NP day trip |

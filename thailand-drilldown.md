@@ -43,6 +43,49 @@ Every window is `[arrival, departure)`. Two calendar flags fall in-window: **Ram
 | **Day trips from Railay** | 20–23 Feb | ⛴ Longtail / speedboat tours | Half/full day | Four Islands boat; Phi Phi · Koh Lanta · Hin Daeng–Hin Muang snorkel/dive boats | Dive shop / boat operator · **2–7d out** | Makha Bucha weekend (21–22 Feb) is peak domestic demand — book dive/snorkel boats early. Bring reef-safe sunscreen; choose operators enforcing no-touch/no-feeding reef rules. |
 
 ---
+## NOTES
+
+* Nov - May, seas are flat
+* Tuk Tuk - 100thb pp
+* Klong Muang for 4 or more nights, and has 
+  * decent beach, but *only* during high tide!
+  * Tubkaek beach good all the time, but it's a resort beach, so enter through Tubkaek Seafood restaurant
+* Stay at least one night on Railey
+  * buy return ticket from Ao Nang. Sit on **left** side. 200thb.
+  * Phra Nang cave beach, gets crowded, go first
+  * Railey Lagoon
+* Ao Nang beach is pretty polluted, not great sand, crowded, not good for swiming. Not worth a beach front resort
+  * Hike to monkey trail beach. Do not take plastic bags - f'ing monkeys...
+  * Nopparathara beach is best sunset, not good for swimming and no shade
+  * Night market for food
+* All the good beaches are boat tours
+* **Tours**
+  * Maya Bay and Phi Phi island tours not really worth it. Too crowded. Maya Bay is now limited. Go super early though
+  * BEST: Early bird Maya Bay, Phi Phi and 4 islands tour. 9 hours!
+  * James Bond tour, no swiming, dirty, crowded.
+  * Phang Nga Bay, if have more time
+  * Hong Island - bit of a gamble based on tide, if the tide is not high enough cannot enter the lagoon, they wont tell you this!
+  * Bamboo Island 
+* **Viewpoints**
+  * Ding Daeng Doi (better if one) & Kuan Nom Saow - easy to reach. Rent a scooter. Sunrise or Sunset
+  * Dragon Crest Mountain (Khao Ngon Nak) - serious uphill hike. Best all round view hike. 7.4km 500m, 200thb pp
+  * Wat Tham Suea - tiger cave temple. 40min up stairs. Next to it are some 'hidden' stairs that go into the jungle for monk houses
+  * Emerald pools. Get there 8:30, take right trail, longer more scenic. 400thb pp. Krabi hotsprings not really worth it, crowded 
+* Kayaking
+  * Klong Root - come early or late. 2-3hr. Get there in high tide 
+  * Ao Thalane - best one in thailand? Get a guide, easy to get lost. High tide. Full circle 2-3 hr. After, M Cafe for great views
+* Spirit Mountain
+* Gentle Giants elephants, better than main reserve in Chang Mai. All rescue, can't touch or feed. $83.
+* Krabi town not worth it.
+* Koh Yao Noi, easy to explore on bike. local community but developed
+* **Food**
+  * Yim Restaurant - local food
+  * 23 Roasters - best coffe
+  * The Tree House cafe
+  * The Boat Coffee - best by the Phong Aung? beach. High tide.
+* Growth Club for yoga
+* Baan Narapas - best resort
+---
 
 ## 3. Accommodation Requirements & Stop-by-Stop Guide
 
