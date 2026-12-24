@@ -45,6 +45,9 @@ Every window is `[arrival, departure)`. Two calendar flags fall in-window: **Ram
 ---
 ## NOTES
 
+* Bangkok vaccines: https://www.thaitravelclinic.com/vaccine-price-list/ - make appointment online. Should get Japanese enc, typhoid, and first **intramuscular** Rabies pre exposure series. Will get second in Saigon or other Vietnam (which will be intramuscular - try to be around 30 days max between. https://vnvc.vn/en/ Vietnam vaccine clinic. Get vaccine record from Bangkok and have our records (including immunity test for Hep A/B) handy.
+* To get to Thai travel clinic: BTS Skytrain (Sukhumvit Line) to Victory Monument Station, use Exit 3, and walk about 10–13 minutes (750 meters) west along Ratchawithi Road to the Hospital for Tropical Diseases.
+The Thai Travel Clinic is located on the 3rd floor of the Hospital for Tropical Diseases (Faculty of Tropical Medicine, Mahidol University).
 * Nov - May, seas are flat
 * Tuk Tuk - 100thb pp
 * Klong Muang for 4 or more nights, and has 
